@@ -1,0 +1,20 @@
+2026-02-12 23:48:35,991 - INFO - Placing order: BTCUSDT BUY MARKET 0.01 None
+2026-02-12 23:48:36,992 - INFO - Mock Order Response: {'orderId': 54359806, 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'status': 'FILLED', 'executedQty': 0.01, 'avgPrice': 58259.99, 'transactTime': '2026-02-12 23:48:36'}
+2026-02-12 23:48:36,994 - INFO - Order completed successfully.
+2026-02-12 23:56:17,697 - INFO - Placing order: BTCUSDT SELL LIMIT 0.01 65000.0
+2026-02-12 23:56:18,698 - INFO - Mock Order Response: {'orderId': 36169629, 'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'status': 'NEW', 'executedQty': 0, 'avgPrice': 65000.0, 'transactTime': '2026-02-12 23:56:18'}
+2026-02-12 23:56:18,706 - INFO - Order completed successfully.
+2026-02-12 23:57:26,172 - INFO - Placing order: BTCUSDT BUY MARKET 0.01 None
+2026-02-12 23:57:26,173 - ERROR - Error occurred: Real API mode not implemented.
+2026-02-13 00:00:30,227 - INFO - Placing order: BTCUSDT BUY MARKET 0.01 None
+2026-02-13 00:00:31,262 - INFO - Mock Order Response: {'orderId': 95841248, 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'status': 'FILLED', 'executedQty': 0.01, 'avgPrice': 52888.58, 'transactTime': '2026-02-13 00:00:31'}
+2026-02-13 00:00:31,294 - INFO - Order completed successfully.
+2026-02-13 00:00:48,050 - INFO - Placing order: BTCUSDT SELL LIMIT 0.01 65000.0
+2026-02-13 00:00:49,051 - INFO - Mock Order Response: {'orderId': 44038088, 'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'status': 'NEW', 'executedQty': 0, 'avgPrice': 65000.0, 'transactTime': '2026-02-13 00:00:49'}
+2026-02-13 00:00:49,051 - INFO - Order completed successfully.
+2026-02-13 00:04:34,804 - INFO - Placing order: BTCUSDT BUY MARKET 0.01 None
+2026-02-13 00:04:35,805 - INFO - Mock Order Response: {'orderId': 15211213, 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'status': 'FILLED', 'executedQty': 0.01, 'avgPrice': 37003.11, 'transactTime': '2026-02-13 00:04:35'}
+2026-02-13 00:04:35,806 - INFO - Order completed successfully.
+2026-02-13 00:04:47,719 - INFO - Placing order: BTCUSDT SELL LIMIT 0.01 65000.0
+2026-02-13 00:04:48,720 - INFO - Mock Order Response: {'orderId': 31911917, 'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'status': 'NEW', 'executedQty': 0, 'avgPrice': 65000.0, 'transactTime': '2026-02-13 00:04:48'}
+2026-02-13 00:04:48,721 - INFO - Order completed successfully.
